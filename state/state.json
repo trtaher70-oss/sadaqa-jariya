@@ -523,6 +523,19 @@
      "url": "https://www.instagram.com/reel/DgTrdE2sAyw/"
     }
    }
+  },
+  {
+   "t": "2026-11-29T04:47+03:00",
+   "slot": "evening",
+   "stream": "retry",
+   "item": "podcast 11",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18105615065372512",
+     "url": "https://www.instagram.com/reel/DgTrwfhBSa1/"
+    }
+   }
   }
  ],
  "fails": {
@@ -532,20 +545,6 @@
   "discover:2026-11-28": 3
  },
  "retry": [
-  {
-   "slot": "evening",
-   "platform": "instagram",
-   "label": "podcast 11",
-   "date": "2026-11-26",
-   "tries": 0,
-   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/queue/podcast-11-ig.mp4",
-   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/queue/podcast-11-yt.mp4",
-   "caption": "تقول «الله أكبر»… وفي قلبك شيء أكبر؟ 🤍\nالمال، الدنيا، الشهوات…\nفي صلاتك القادمة: قلها وأنت تعنيها.\n\nاكتب شيئاً تؤجر عليه 🤍\n\nالمصدر: فاهم 36 | سلسلة تذوق العبادات (1) الصلاة | مع د. أحمد العربي — فاهم بودكاست (@Fahem.Podcast)\nhttps://www.youtube.com/watch?v=63_AOCldyXo\nالمقطع من 1:20:22 إلى 1:21:15 (مدة الحلقة الأصلية 2:12:48)\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#الصلاة #الله_أكبر #الخشوع #صدقة_جارية #تذكير",
-   "thumb_ms": 1500,
-   "yt_title": "",
-   "yt_desc": "",
-   "tags": []
-  },
   {
    "slot": "evening",
    "platform": "instagram",
