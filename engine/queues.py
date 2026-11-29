@@ -52,7 +52,7 @@ def build_queue(stream, sst, wd):
     ig = download(it["ig_asset"], wd / "ig.mp4")
     yt = download(it["yt_asset"], wd / "yt.mp4") if it.get("yt_asset") else ig
     sst.setdefault("done", []).append(it["id"])
-    return {"mp4": ig, "mp4_yt": yt, "thumb_ms": it.get("thumb_ms", 1500), "caption": it["caption"],
+    return {"mp4": ig, "mp4_yt": yt, "url": it["ig_asset"], "thumb_ms": it.get("thumb_ms", 1500), "caption": it["caption"],
             "yt_title": it.get("yt_title", it.get("title", ""))[:100], "yt_desc": it.get("yt_desc", it["caption"]),
             "tags": it.get("tags", []), "label": f"{stream} {it['id']}"}
 
@@ -236,5 +236,5 @@ def use_preview(slot_name, stream, sst, wd):
         return None
     sst.clear()
     sst.update(p["after"])
-    return {"mp4": mp4, "thumb_ms": p.get("thumb_ms", 1500), "caption": p["caption"], "yt_title": p.get("yt_title", ""),
+    return {"mp4": mp4, "url": p["full"], "thumb_ms": p.get("thumb_ms", 1500), "caption": p["caption"], "yt_title": p.get("yt_title", ""),
             "yt_desc": p.get("yt_desc", p["caption"]), "label": p["label"]}

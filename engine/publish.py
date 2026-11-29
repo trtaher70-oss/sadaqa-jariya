@@ -16,10 +16,16 @@ class NotEligible(Exception):
     """Instagram refuses trial reels for this account (needs more followers)."""
 
 
-def _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial=None):
-    """Container → upload → wait until Instagram has processed the video. Returns the container id."""
-    data = {"media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
-            "share_to_feed": "true", "thumb_offset": str(thumb_ms), "access_token": tok}
+def _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial=None, url=None):
+    """Container → upload (or let Instagram fetch `url`) → wait until processed. Returns the container id."""
+    # a negative thumb_offset makes Instagram reject the container with "Invalid parameter" (code 100)
+    thumb = max(0, int(thumb_ms or 0))
+    data = {"media_type": "REELS", "caption": caption[:2200], "share_to_feed": "true", "thumb_offset": str(thumb),
+            "access_token": tok}
+    if url:
+        data["video_url"] = url
+    else:
+        data["upload_type"] = "resumable"
     if trial:  # Trial reel: shown to non-followers first; SS_PERFORMANCE = shared to followers if it performs well
         data["trial_params"] = json.dumps({"graduation_strategy": trial})
     c = requests.post(f"{GRAPH}/{uid}/media", data=data, timeout=120).json()
@@ -27,12 +33,14 @@ def _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial=None):
         raise NotEligible(c["error"].get("error_user_msg", "trial reels not available"))
     if "id" not in c:
         raise RuntimeError(f"instagram container: {c}")
-    size = os.path.getsize(mp4)
-    with open(mp4, "rb") as f:
-        up = requests.post(f"https://rupload.facebook.com/ig-api-upload/{os.environ.get('GRAPH_VERSION', 'v23.0')}/{c['id']}",
-                           headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}, data=f, timeout=900).json()
-    if not up.get("success"):
-        raise RuntimeError(f"instagram upload: {up}")
+    if not url:
+        size = os.path.getsize(mp4)
+        with open(mp4, "rb") as f:
+            up = requests.post(f"https://rupload.facebook.com/ig-api-upload/{os.environ.get('GRAPH_VERSION', 'v23.0')}/{c['id']}",
+                               headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}, data=f,
+                               timeout=900).json()
+        if not up.get("success"):
+            raise RuntimeError(f"instagram upload: {up}")
     for _ in range(90):  # wait for Instagram to process the video (up to 15 min)
         st = requests.get(f"{GRAPH}/{c['id']}", params={"fields": "status_code,status", "access_token": tok}, timeout=60).json()
         if st.get("status_code") == "FINISHED":
@@ -67,17 +75,19 @@ def ig_already_posted(caption, hours=20):
     return None
 
 
-def instagram(mp4, caption, thumb_ms=1500, trial=None):
+def instagram(mp4, caption, thumb_ms=1500, trial=None, url=None):
+    """`url`: public link to the same mp4. Instagram then fetches the file itself, which is far more reliable than
+    the direct upload (rupload often answers "ProcessingFailedError" for no reason). Retries alternate both ways."""
     uid, tok = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
     dup = ig_already_posted(caption)
     if dup:  # never post the same reel twice
         raise AlreadyPosted(dup)
     # Instagram sometimes fails to process an upload ("Request processing failed"): start over with a new
-    # container, up to 5 times. Nothing is visible before media_publish, so these retries can never double-post.
+    # container, up to 5 times (by link, then direct upload, then by link …). Nothing is visible before media_publish, so these retries can never double-post.
     last = None
     for attempt in range(5):
         try:
-            cid = _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial)
+            cid = _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial, url if url and attempt % 2 == 0 else None)
             break
         except NotEligible:
             raise

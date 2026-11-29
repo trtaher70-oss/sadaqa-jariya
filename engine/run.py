@@ -137,13 +137,18 @@ def do_slot(st, slot, dry=False):
                               "occasion": occ, "results": {"instagram": {"id": "already", "url": dup, "note": "منشور مسبقاً — لم يُكرَّر"}}})
             print(f"[{slot['name']}] already on Instagram ({dup}) — not posted again", flush=True)
             return
+    if "instagram" in slot["platforms"] and publish.enabled("instagram") and not item.get("url"):
+        try:  # host the freshly rendered file so Instagram can fetch it by link
+            item["url"] = Q.upload("preview", item["mp4"], f"ig-{slot['name']}.mp4", "video/mp4")
+        except Exception as e:  # noqa: BLE001 — direct upload still works without it
+            print(f"[{slot['name']}] no public link for Instagram: {e}", flush=True)
     for plat in slot["platforms"]:
         if not publish.enabled(plat):
             continue
         try:
             if plat == "instagram":
                 try:
-                    results[plat] = publish.instagram(item["mp4"], item["caption"], item.get("thumb_ms", 1500), slot.get("trial"))
+                    results[plat] = publish.instagram(item["mp4"], item["caption"], item.get("thumb_ms", 1500), slot.get("trial"), item.get("url"))
                     if slot.get("trial"):
                         results[plat]["trial"] = slot["trial"]
                 except publish.NotEligible as e:
@@ -151,7 +156,7 @@ def do_slot(st, slot, dry=False):
                         st["slots"][slot["name"]] = now.date().isoformat()
                         print(f"[{slot['name']}] {e} — skipped", flush=True)
                         return
-                    results[plat] = publish.instagram(item["mp4"], item["caption"], item.get("thumb_ms", 1500))
+                    results[plat] = publish.instagram(item["mp4"], item["caption"], item.get("thumb_ms", 1500), url=item.get("url"))
             elif plat == "youtube":
                 results[plat] = publish.youtube(item.get("mp4_yt") or item["mp4"], item["yt_title"], item["yt_desc"], item.get("tags"))
         except Exception as e:  # noqa: BLE001  — keep the other platform; never re-post the same slot

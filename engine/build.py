@@ -183,7 +183,7 @@ def render(props, wd):
     pf = wd / "props.json"
     pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
     p0 = props["pages"][0]
-    cover_t = min(p0["e"] - 0.2, p0["words"][-1]["e"] + 0.2)
+    cover_t = max(0.5, min(p0["e"] - 0.2, p0["words"][-1]["e"] + 0.2))  # never negative (Instagram rejects it)
     run(["node", "render_one.mjs", str(pf), str(wd / "video.mp4"), str(wd / "cover.jpg"), str(round(cover_t * FPS))], cwd=VIDEO)
     return wd / "video.mp4", round(cover_t * 1000)
 
