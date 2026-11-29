@@ -510,6 +510,19 @@
      "url": "https://youtube.com/shorts/2Z4RFOpnmEE"
     }
    }
+  },
+  {
+   "t": "2026-11-29T04:44+03:00",
+   "slot": "evening",
+   "stream": "retry",
+   "item": "podcast 09",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17889367311503887",
+     "url": "https://www.instagram.com/reel/DgTrdE2sAyw/"
+    }
+   }
   }
  ],
  "fails": {
@@ -519,20 +532,6 @@
   "discover:2026-11-28": 3
  },
  "retry": [
-  {
-   "slot": "evening",
-   "platform": "instagram",
-   "label": "podcast 09",
-   "date": "2026-11-25",
-   "tries": 0,
-   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/queue/podcast-09-ig.mp4",
-   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/queue/podcast-09-yt.mp4",
-   "caption": "أربعون سنة لم تفُته تكبيرة الإحرام… إلا يوم ماتت أمه 🤍\nوآخر فاتته الجماعة فصلّاها ٢٧ مرة!\nمتى آخر مرة أذّن المؤذن وأنت في المسجد؟\n\nاكتب شيئاً تؤجر عليه 🤍\n\nالمصدر: فاهم 36 | سلسلة تذوق العبادات (1) الصلاة | مع د. أحمد العربي — فاهم بودكاست (@Fahem.Podcast)\nhttps://www.youtube.com/watch?v=63_AOCldyXo\nالمقطع من 46:13 إلى 47:54 (مدة الحلقة الأصلية 2:12:48)\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#الصلاة #صلاة_الجماعة #قصص_السلف #صدقة_جارية #تذكير",
-   "thumb_ms": 1500,
-   "yt_title": "",
-   "yt_desc": "",
-   "tags": []
-  },
   {
    "slot": "evening",
    "platform": "instagram",
