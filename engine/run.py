@@ -165,12 +165,48 @@ def do_slot(st, slot, dry=False):
     if ok:  # content pointer advances and the slot counts as done only when something was really published
         st["streams"] = streams
         st["slots"][slot["name"]] = now.date().isoformat()
+        for plat, r in results.items():  # the other platform failed: retry just that one in the next runs
+            if "error" in r and (item.get("url") or item.get("yt_url")):
+                st.setdefault("retry", []).append({"slot": slot["name"], "platform": plat, "label": item["label"],
+                    "date": now.date().isoformat(), "tries": 0, "url": item.get("url"), "yt_url": item.get("yt_url") or item.get("url"),
+                    "caption": item["caption"], "thumb_ms": item.get("thumb_ms", 1500), "yt_title": item.get("yt_title", ""),
+                    "yt_desc": item.get("yt_desc", item["caption"]), "tags": item.get("tags", [])})
     # nothing published → slot stays open: the next run (30 min later) tries again, up to 3 times a day
     st["log"].append({"t": now.isoformat(timespec="minutes"), "slot": slot["name"], "stream": used, "item": item["label"], "occasion": occ,
                       "results": results})
     print(json.dumps(results, ensure_ascii=False), flush=True)
     if not ok:
         raise RuntimeError(f"slot {slot['name']}: publishing failed {results}")
+
+
+RETRY_MAX = 4
+
+
+def do_retry(st):
+    """Publish one reel that reached only some platforms (e.g. YouTube ok, Instagram failed). One per run."""
+    r = st["retry"][0]
+    now = dt.datetime.now(TZ)
+    r["tries"] += 1
+    res = {}
+    try:
+        if r["platform"] == "instagram":
+            try:
+                res = publish.instagram(None, r["caption"], r.get("thumb_ms", 1500), url=r["url"])
+            except publish.AlreadyPosted as e:
+                res = {"id": "already", "url": str(e), "note": "منشور مسبقاً — لم يُكرَّر"}
+        elif r["platform"] == "youtube":
+            mp4 = Q.download(r["yt_url"].split("?")[0], ROOT / "work" / "retry" / "yt.mp4")
+            res = publish.youtube(mp4, r["yt_title"], r["yt_desc"], r.get("tags"))
+    except Exception as e:  # noqa: BLE001
+        res = {"error": str(e)[:500]}
+    done = "id" in res
+    if done or r["tries"] >= RETRY_MAX:
+        st["retry"].pop(0)
+        if not done:
+            res["note"] = f"توقفت المحاولة بعد {RETRY_MAX} مرات"
+    st["log"].append({"t": now.isoformat(timespec="minutes"), "slot": r["slot"], "stream": "retry", "item": r["label"],
+                      "occasion": None, "results": {r["platform"]: res}})
+    print(f"[retry {r['slot']} → {r['platform']}] {r['label']}:", json.dumps(res, ensure_ascii=False), flush=True)
 
 
 def previews(st, only=None):
@@ -198,6 +234,11 @@ def main():
     else:
         slots = due_slots(st, dt.datetime.now(TZ))[:1]
     if not slots:
+        if st.get("retry") and not dry:
+            do_retry(st)
+            save_state(st)
+            write_stats()
+            return
         print("nothing due")
         return
     try:

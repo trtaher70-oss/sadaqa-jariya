@@ -87,7 +87,8 @@ def instagram(mp4, caption, thumb_ms=1500, trial=None, url=None):
     last = None
     for attempt in range(5):
         try:
-            cid = _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial, url if url and attempt % 2 == 0 else None)
+            by_link = url and (attempt % 2 == 0 or not mp4)
+            cid = _ig_prepare(mp4, caption, thumb_ms, uid, tok, trial, url if by_link else None)
             break
         except NotEligible:
             raise

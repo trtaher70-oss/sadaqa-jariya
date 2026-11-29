@@ -31,4 +31,4 @@ if __name__ == "__main__":
     st = json.loads((ROOT / "state" / "state.json").read_text(encoding="utf-8")) if (ROOT / "state" / "state.json").is_file() else {"slots": {}}
     due = [s for s in slots_for(now.date()) if (now.hour, now.minute) >= tuple(map(int, s["time"].split(":")))
            and st["slots"].get(s["name"]) != now.date().isoformat()]
-    print("due=" + ("yes" if due or os.environ.get("FORCE") or os.environ.get("PREV") == "true" else "no"))
+    print("due=" + ("yes" if due or st.get("retry") or os.environ.get("FORCE") or os.environ.get("PREV") == "true" else "no"))
