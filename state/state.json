@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 23,
-   "rot": 9,
+   "n": 25,
+   "rot": 10,
    "khatma": 1
   },
   "podcast": {
@@ -44,7 +44,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-11-28",
+  "afternoon": "2026-11-29",
   "morning": "2026-11-29",
   "evening": "2026-11-28",
   "discover": "2026-11-28",
@@ -561,6 +561,19 @@
     "instagram": {
      "id": "18103654856645775",
      "url": "https://www.instagram.com/reel/DgUdiyyhNRt/"
+    }
+   }
+  },
+  {
+   "t": "2026-11-29T15:02+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:23-24 qatami",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18032439362861179",
+     "url": "https://www.instagram.com/reel/DgUyJi5M7aq/"
     }
    }
   }
