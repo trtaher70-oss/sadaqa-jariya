@@ -28,7 +28,8 @@
     "05",
     "06",
     "07",
-    "08"
+    "08",
+    "09"
    ]
   },
   "pool:white_days": {
@@ -46,7 +47,7 @@
  },
  "slots": {
   "afternoon": "2026-11-29",
-  "morning": "2026-11-29",
+  "morning": "2026-11-30",
   "evening": "2026-11-29",
   "discover": "2026-11-29",
   "friday_asr": "2026-11-27"
@@ -606,6 +607,19 @@
     "youtube": {
      "id": "kxXw4zbq0G8",
      "url": "https://youtube.com/shorts/kxXw4zbq0G8"
+    }
+   }
+  },
+  {
+   "t": "2026-11-30T12:02+03:00",
+   "slot": "morning",
+   "stream": "morning_queue",
+   "item": "morning_queue 09",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18128052767293511",
+     "url": "https://www.instagram.com/reel/DgXCWCIO8qQ/"
     }
    }
   }
