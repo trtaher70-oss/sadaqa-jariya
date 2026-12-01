@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 26,
-   "rot": 12,
+   "n": 27,
+   "rot": 13,
    "khatma": 1
   },
   "podcast": {
@@ -48,7 +48,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-11-30",
+  "afternoon": "2026-12-01",
   "morning": "2026-12-01",
   "evening": "2026-11-30",
   "discover": "2026-11-30",
@@ -679,6 +679,19 @@
     "instagram": {
      "id": "17899011642616781",
      "url": "https://www.instagram.com/reel/DgZnN-GtcSZ/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-01T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:26-26 islam",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18105410033383311",
+     "url": "https://www.instagram.com/reel/DgZ7qApRnPM/"
     }
    }
   }
