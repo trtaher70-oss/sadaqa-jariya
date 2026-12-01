@@ -38,7 +38,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 3
+   "i": 4
   },
   "pool:friday": {
    "i": 1
@@ -51,7 +51,7 @@
   "afternoon": "2026-12-01",
   "morning": "2026-12-01",
   "evening": "2026-11-30",
-  "discover": "2026-11-30",
+  "discover": "2026-12-01",
   "friday_asr": "2026-11-27"
  },
  "log": [
@@ -692,6 +692,20 @@
     "instagram": {
      "id": "18105410033383311",
      "url": "https://www.instagram.com/reel/DgZ7qApRnPM/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-01T18:02+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 04 peshawa",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18098219786667527",
+     "url": "https://www.instagram.com/reel/DgaQVWTPDIt/",
+     "trial": "SS_PERFORMANCE"
     }
    }
   }
