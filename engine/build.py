@@ -129,6 +129,15 @@ def pages_for(timed):
     return out
 
 
+def cut_limits(prev, nxt, first_t, last_t):
+    """Boundaries the audio cut must not cross: the previous ayah's end and the next ayah's first word.
+    A neighbour whose timings overlap ours is a bad alignment (it once claimed 33:57 started inside 33:56 and the
+    Friday reel lost «صلوا عليه وسلموا تسليما») — ignore it and let the silence detection find the real edge."""
+    lim0 = prev["w"][-1][1] if prev and prev["w"][-1][1] <= first_t + 0.05 else None
+    lim1 = nxt["w"][0][1] if nxt and nxt["w"][0][0] >= last_t - 0.05 else None
+    return lim0, lim1
+
+
 # ------------------------------------------------------------------ props (video description)
 def props_for(rk, su, ayat, hook, kind, wd):
     """Describe the reel for Remotion. The recitation of the consecutive `ayat` is cut as ONE continuous piece,
@@ -149,8 +158,12 @@ def props_for(rk, su, ayat, hook, kind, wd):
     first_t, last_t = units[0][1][0][0], units[-1][1][-1][1]
     prev = a["ayat"].get(str(ayat[0] - 1)) if units[0][3] else None
     nxt = a["ayat"].get(str(ayat[-1] + 1))
-    cut0 = voice_start(src, first_t, limit=prev["w"][-1][1] if prev else None)
-    cut1 = voice_end(src, last_t, limit=nxt["w"][0][1] if nxt else None)
+    lim0, lim1 = cut_limits(prev, nxt, first_t, last_t)
+    cut0 = voice_start(src, first_t, limit=lim0)
+    cut1 = voice_end(src, last_t, limit=lim1)
+    if cut1 < last_t - 0.15 or cut0 > first_t + 0.15:  # never publish an ayah with its start or end cut off
+        raise RuntimeError(f"recitation cut would drop words ({rk} {su}:{ayat[0]}-{ayat[-1]}: "
+                           f"{cut0:.2f}-{cut1:.2f} vs words {first_t:.2f}-{last_t:.2f})")
     mp3 = pub / "recitation.mp3"
     dur = cut1 - cut0
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{cut0:.3f}", "-to", f"{cut1 + 0.25:.3f}", "-i", str(src),
