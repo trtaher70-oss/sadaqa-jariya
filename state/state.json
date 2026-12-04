@@ -49,7 +49,7 @@
    "i": 2
   },
   "pool:friday_hour": {
-   "i": 1
+   "i": 2
   }
  },
  "slots": {
@@ -57,7 +57,7 @@
   "morning": "2026-12-04",
   "evening": "2026-12-03",
   "discover": "2026-12-03",
-  "friday_asr": "2026-11-27"
+  "friday_asr": "2026-12-04"
  },
  "log": [
   {
@@ -881,6 +881,19 @@
     "instagram": {
      "id": "18101230898408356",
      "url": "https://www.instagram.com/reel/Dghvkb5pT7m/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-04T16:32+03:00",
+   "slot": "friday_asr",
+   "stream": "pool:friday_hour",
+   "item": "occasion:friday_hour fh2 idrees",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18342309610257521",
+     "url": "https://www.instagram.com/reel/Dgh0dY9hKXI/"
     }
    }
   }
