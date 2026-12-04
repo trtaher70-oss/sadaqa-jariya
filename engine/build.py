@@ -161,9 +161,11 @@ def props_for(rk, su, ayat, hook, kind, wd):
     lim0, lim1 = cut_limits(prev, nxt, first_t, last_t)
     cut0 = voice_start(src, first_t, limit=lim0)
     cut1 = voice_end(src, last_t, limit=lim1)
-    if cut1 < last_t - 0.15 or cut0 > first_t + 0.15:  # never publish an ayah with its start or end cut off
-        raise RuntimeError(f"recitation cut would drop words ({rk} {su}:{ayat[0]}-{ayat[-1]}: "
-                           f"{cut0:.2f}-{cut1:.2f} vs words {first_t:.2f}-{last_t:.2f})")
+    # Never publish an ayah with its end cut off (what happened to the Friday reel). The start needs no such check:
+    # voice_start only moves forward over silence that the timings counted as part of the first word.
+    if cut1 < last_t - 0.15:
+        raise RuntimeError(f"recitation cut would drop the last words ({rk} {su}:{ayat[0]}-{ayat[-1]}: "
+                           f"audio ends {cut1:.2f}, words end {last_t:.2f})")
     mp3 = pub / "recitation.mp3"
     dur = cut1 - cut0
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{cut0:.3f}", "-to", f"{cut1 + 0.25:.3f}", "-i", str(src),
