@@ -48,7 +48,7 @@ def main():
         taf = json.loads((ROOT / "data" / "tafsir_muyassar.json").read_text(encoding="utf-8"))
         todo = [p for p in ps if not has(h, *p)][:n]
         for su, a, b in todo:
-            txt = " ".join(taf[f"{su}:{x}"] for x in range(a, b + 1))
+            txt = " ".join(taf.get(f"{su}:{x}", "") for x in range(a, b + 1)).strip() or "(تفسيرها مدمج مع الآية السابقة)"
             print(f"{su}:{a}-{b} [{B.SURAS[su - 1]}] {txt[:int(__import__("os").environ.get("CH", 240))]}")
     elif cmd == "add":
         new = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
