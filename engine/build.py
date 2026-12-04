@@ -257,18 +257,30 @@ def next_khatma(st):
     return next_khatma(st)
 
 
+def khatma_hook(su, ayat):
+    """The opening line written for this passage: the line of its first ayah, else of any ayah inside it."""
+    f = DATA / "khatma_hooks.json"
+    hooks = json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
+    line = next((hooks[f"{su}:{n}"] for n in ayat if f"{su}:{n}" in hooks), "")
+    if not line:
+        print(f"khatma: no opening line written for {su}:{ayat[0]}-{ayat[-1]} (data/khatma_hooks.json)", flush=True)
+    return line
+
+
 def build_khatma(st, wd):
     rk, su, ayat = next_khatma(st)
     rng = f"{ar(ayat[0])}" + (f"–{ar(ayat[-1])}" if len(ayat) > 1 else "")
     juz = Q[f"{su}:{ayat[0]}"]["juz"]
-    hook = f"سورة {SURAS[su - 1]}"
-    kind = f"ختمة — الجزء {ar(juz)}"
+    line = khatma_hook(su, ayat)  # an opening line from the tafsir's meaning (data/khatma_hooks.json), if written
+    hook = line or f"سورة {SURAS[su - 1]}"
+    kind = f"ختمة — الجزء {ar(juz)}" + (f" · سورة {SURAS[su - 1]}" if line else "")
     props = props_for(rk, su, ayat, hook, kind, wd)
     mp4, thumb = render(props, wd)
     taf = tafsir_for(su, ayat)
     if len(taf) > 1500:
         taf = taf[:1500].rsplit(" ", 1)[0] + "…"
-    cap = (f"﴿ سورة {SURAS[su - 1]} — الآيات {rng} ﴾ · الجزء {ar(juz)}\n"
+    cap = (f"{line}\n\n" if line else "") + (
+           f"﴿ سورة {SURAS[su - 1]} — الآيات {rng} ﴾ · الجزء {ar(juz)}\n"
            f"ختمة صدقة جارية رقم {ar(st.get('khatma', 1))} — آيات كل يوم حتى نختم القرآن معاً\n\n"
            f"التفسير الميسر:\n{taf}\n\n"
            f"شاركها… لعلها تكون صدقة جارية لك 🤍\n"
@@ -276,7 +288,9 @@ def build_khatma(st, wd):
            f"التلاوة: {REC[rk]['name']}\n\n"
            f"{DEDICATION}\n\n"
            f"#قرآن #تلاوة #{REC[rk]['tag']} #صدقة_جارية #تذكير")
-    yt_title = f"سورة {SURAS[su - 1]} {rng} | {REC[rk]['name'].replace('القارئ ', '').replace('الشيخ ', '')} | تلاوة خاشعة"
+    who = REC[rk]['name'].replace('القارئ ', '').replace('الشيخ ', '')
+    yt_title = (f"{line} | سورة {SURAS[su - 1]} {rng} | {who}" if line
+                else f"سورة {SURAS[su - 1]} {rng} | {who} | تلاوة خاشعة")
     return {"mp4": mp4, "thumb_ms": thumb, "caption": cap, "yt_title": yt_title[:100], "yt_desc": cap,
             "label": f"khatma {su}:{ayat[0]}-{ayat[-1]} {rk}"}
 
