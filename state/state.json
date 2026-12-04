@@ -912,6 +912,19 @@
      "url": "https://youtube.com/shorts/KW7HpopPVfA"
     }
    }
+  },
+  {
+   "t": "2026-12-04T18:31+03:00",
+   "slot": "discover",
+   "stream": "retry",
+   "item": "discover 07 wadee",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18121875134586333",
+     "url": "https://www.instagram.com/reel/DgiCE7LCsTQ/"
+    }
+   }
   }
  ],
  "fails": {
@@ -920,20 +933,5 @@
   "discover:2026-11-27": 3,
   "discover:2026-11-28": 3
  },
- "retry": [
-  {
-   "slot": "discover",
-   "platform": "instagram",
-   "label": "discover 07 wadee",
-   "date": "2026-12-04",
-   "tries": 0,
-   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612031803",
-   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612031803",
-   "caption": "دعاء موسى قبل أن يواجه فرعون\n\nقلها قبل كل أمر صعب: امتحان، مقابلة، كلام تخاف منه.\n﴿رب اشرح لي صدري ويسر لي أمري﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ وديع اليمني · سورة طه — الآية ٢٥–٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#دعاء #تيسير #وديع_اليمني #صدقة_جارية #تذكير",
-   "thumb_ms": 3010,
-   "yt_title": "دعاء موسى قبل أن يواجه فرعون | القارئ وديع اليمني",
-   "yt_desc": "دعاء موسى قبل أن يواجه فرعون\n\nقلها قبل كل أمر صعب: امتحان، مقابلة، كلام تخاف منه.\n﴿رب اشرح لي صدري ويسر لي أمري﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ وديع اليمني · سورة طه — الآية ٢٥–٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#دعاء #تيسير #وديع_اليمني #صدقة_جارية #تذكير",
-   "tags": []
-  }
- ]
+ "retry": []
 }
