@@ -43,7 +43,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 6
+   "i": 7
   },
   "pool:friday": {
    "i": 2
@@ -56,7 +56,7 @@
   "afternoon": "2026-12-04",
   "morning": "2026-12-04",
   "evening": "2026-12-03",
-  "discover": "2026-12-03",
+  "discover": "2026-12-04",
   "friday_asr": "2026-12-04"
  },
  "log": [
@@ -896,6 +896,22 @@
      "url": "https://www.instagram.com/reel/Dgh0dY9hKXI/"
     }
    }
+  },
+  {
+   "t": "2026-12-04T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 07 wadee",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "error": "instagram publish: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A1t5K6JPvyxlGVEV_IAScg1'}}"
+    },
+    "youtube": {
+     "id": "KW7HpopPVfA",
+     "url": "https://youtube.com/shorts/KW7HpopPVfA"
+    }
+   }
   }
  ],
  "fails": {
@@ -904,5 +920,20 @@
   "discover:2026-11-27": 3,
   "discover:2026-11-28": 3
  },
- "retry": []
+ "retry": [
+  {
+   "slot": "discover",
+   "platform": "instagram",
+   "label": "discover 07 wadee",
+   "date": "2026-12-04",
+   "tries": 0,
+   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612031803",
+   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612031803",
+   "caption": "دعاء موسى قبل أن يواجه فرعون\n\nقلها قبل كل أمر صعب: امتحان، مقابلة، كلام تخاف منه.\n﴿رب اشرح لي صدري ويسر لي أمري﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ وديع اليمني · سورة طه — الآية ٢٥–٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#دعاء #تيسير #وديع_اليمني #صدقة_جارية #تذكير",
+   "thumb_ms": 3010,
+   "yt_title": "دعاء موسى قبل أن يواجه فرعون | القارئ وديع اليمني",
+   "yt_desc": "دعاء موسى قبل أن يواجه فرعون\n\nقلها قبل كل أمر صعب: امتحان، مقابلة، كلام تخاف منه.\n﴿رب اشرح لي صدري ويسر لي أمري﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ وديع اليمني · سورة طه — الآية ٢٥–٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#دعاء #تيسير #وديع_اليمني #صدقة_جارية #تذكير",
+   "tags": []
+  }
+ ]
 }
