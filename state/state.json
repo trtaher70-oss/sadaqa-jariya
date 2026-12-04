@@ -46,7 +46,7 @@
    "i": 6
   },
   "pool:friday": {
-   "i": 1
+   "i": 2
   },
   "pool:friday_hour": {
    "i": 1
@@ -868,6 +868,19 @@
     "instagram": {
      "id": "18104832284387897",
      "url": "https://www.instagram.com/reel/DghqDSFBZNy/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-04T15:48+03:00",
+   "slot": "morning",
+   "stream": "pool:friday",
+   "item": "occasion:friday fr2 idrees",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18101230898408356",
+     "url": "https://www.instagram.com/reel/Dghvkb5pT7m/"
     }
    }
   }
