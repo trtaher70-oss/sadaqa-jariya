@@ -298,7 +298,8 @@ def build_item(it, cyc, wd, start=0):
     mp4, thumb = render(props, wd)
     ref = f"سورة {SURAS[su - 1]} — الآية {ar(rng.replace('-', '–'))}"
     tags = [t for t in it["tags"] if t != "قرآن"][:2] + [REC[rk]["tag"], "صدقة_جارية", "تذكير"]
-    cap = (f"{it['hook']}\n\n{it['caption']}\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\n"
+    cap = (f"{it['lead']}\n\n" if it.get("lead") else "") + (  # optional opening line (e.g. a corrected re-post)
+           f"{it['hook']}\n\n{it['caption']}\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\n"
            f"التلاوة: {REC[rk]['name']} · {ref}\n\n{DEDICATION}\n\n" + " ".join("#" + t for t in tags))
     return {"mp4": mp4, "thumb_ms": thumb, "caption": cap, "yt_title": f"{it['hook']} | {REC[rk]['name']}"[:100],
             "yt_desc": cap, "label": f"{it.get('_label', 'curated')} {it['id']} {rk}"}
