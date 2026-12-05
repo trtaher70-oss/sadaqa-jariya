@@ -994,6 +994,19 @@
      "url": "https://youtube.com/shorts/V0mz00H6MCg"
     }
    }
+  },
+  {
+   "t": "2026-12-05T18:32+03:00",
+   "slot": "discover",
+   "stream": "retry",
+   "item": "discover 08 hazza",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18133928344694951",
+     "url": "https://www.instagram.com/reel/Dgkm8LaBq-p/"
+    }
+   }
   }
  ],
  "fails": {
@@ -1002,20 +1015,5 @@
   "discover:2026-11-27": 3,
   "discover:2026-11-28": 3
  },
- "retry": [
-  {
-   "slot": "discover",
-   "platform": "instagram",
-   "label": "discover 08 hazza",
-   "date": "2026-12-05",
-   "tries": 0,
-   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612041802",
-   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612041802",
-   "caption": "تبحث عن الطمأنينة؟\n\nليست في المال ولا في الناس…\n﴿ألا بذكر الله تطمئن القلوب﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ هزاع البلوشي · سورة الرعد — الآية ٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#ذكر_الله #طمأنينة #هزاع_البلوشي #صدقة_جارية #تذكير",
-   "thumb_ms": 16460,
-   "yt_title": "تبحث عن الطمأنينة؟ | القارئ هزاع البلوشي",
-   "yt_desc": "تبحث عن الطمأنينة؟\n\nليست في المال ولا في الناس…\n﴿ألا بذكر الله تطمئن القلوب﴾\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ هزاع البلوشي · سورة الرعد — الآية ٢٨\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#ذكر_الله #طمأنينة #هزاع_البلوشي #صدقة_جارية #تذكير",
-   "tags": []
-  }
- ]
+ "retry": []
 }
