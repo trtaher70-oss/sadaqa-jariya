@@ -1218,6 +1218,19 @@
      "url": "https://youtube.com/shorts/qEe3XqhCp7U"
     }
    }
+  },
+  {
+   "t": "2026-12-08T19:49+03:00",
+   "slot": "discover",
+   "stream": "retry",
+   "item": "discover 11 islam",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17902595853438473",
+     "url": "https://www.instagram.com/reel/DgseNLpOjil/"
+    }
+   }
   }
  ],
  "fails": {
@@ -1226,20 +1239,5 @@
   "discover:2026-11-27": 3,
   "discover:2026-11-28": 3
  },
- "retry": [
-  {
-   "slot": "discover",
-   "platform": "instagram",
-   "label": "discover 11 islam",
-   "date": "2026-12-08",
-   "tries": 0,
-   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612071804",
-   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612071804",
-   "caption": "دعاء آدم بعد أول ذنب\n\nأول توبة في تاريخ البشر… اعتراف وانكسار: ﴿ربنا ظلمنا أنفسنا﴾.\nقلها بقلبك الآن.\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ إسلام صبحي · سورة الأعراف — الآية ٢٣\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#التوبة #دعاء #اسلام_صبحي #صدقة_جارية #تذكير",
-   "thumb_ms": 14500,
-   "yt_title": "دعاء آدم بعد أول ذنب | القارئ إسلام صبحي",
-   "yt_desc": "دعاء آدم بعد أول ذنب\n\nأول توبة في تاريخ البشر… اعتراف وانكسار: ﴿ربنا ظلمنا أنفسنا﴾.\nقلها بقلبك الآن.\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ إسلام صبحي · سورة الأعراف — الآية ٢٣\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#التوبة #دعاء #اسلام_صبحي #صدقة_جارية #تذكير",
-   "tags": []
-  }
- ]
+ "retry": []
 }
