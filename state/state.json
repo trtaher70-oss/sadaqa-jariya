@@ -51,7 +51,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 10
+   "i": 11
   },
   "pool:friday": {
    "i": 2
@@ -64,7 +64,7 @@
   "afternoon": "2026-12-08",
   "morning": "2026-12-08",
   "evening": "2026-12-07",
-  "discover": "2026-12-07",
+  "discover": "2026-12-08",
   "friday_asr": "2026-12-04"
  },
  "log": [
@@ -1202,6 +1202,22 @@
      "url": "https://youtube.com/shorts/4PdkiDRQF4A"
     }
    }
+  },
+  {
+   "t": "2026-12-08T19:46+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 11 islam",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "error": "instagram publish: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A77F0wA1KtqCPBe5PKTlxY4'}}"
+    },
+    "youtube": {
+     "id": "qEe3XqhCp7U",
+     "url": "https://youtube.com/shorts/qEe3XqhCp7U"
+    }
+   }
   }
  ],
  "fails": {
@@ -1210,5 +1226,20 @@
   "discover:2026-11-27": 3,
   "discover:2026-11-28": 3
  },
- "retry": []
+ "retry": [
+  {
+   "slot": "discover",
+   "platform": "instagram",
+   "label": "discover 11 islam",
+   "date": "2026-12-08",
+   "tries": 0,
+   "url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612071804",
+   "yt_url": "https://github.com/trtaher70-oss/sadaqa-jariya/releases/download/preview/discover.mp4?v=202612071804",
+   "caption": "دعاء آدم بعد أول ذنب\n\nأول توبة في تاريخ البشر… اعتراف وانكسار: ﴿ربنا ظلمنا أنفسنا﴾.\nقلها بقلبك الآن.\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ إسلام صبحي · سورة الأعراف — الآية ٢٣\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#التوبة #دعاء #اسلام_صبحي #صدقة_جارية #تذكير",
+   "thumb_ms": 14500,
+   "yt_title": "دعاء آدم بعد أول ذنب | القارئ إسلام صبحي",
+   "yt_desc": "دعاء آدم بعد أول ذنب\n\nأول توبة في تاريخ البشر… اعتراف وانكسار: ﴿ربنا ظلمنا أنفسنا﴾.\nقلها بقلبك الآن.\n\nشاركها… لعلها تكون صدقة جارية لك 🤍\n\nالتلاوة: القارئ إسلام صبحي · سورة الأعراف — الآية ٢٣\n\n🤍 هذا الحساب صدقة جارية عن صاحبه ووالديه وأهله وذريته ومن يحب، أحياءً وأمواتاً — لا تنسَهم من دعائك\n\n#التوبة #دعاء #اسلام_صبحي #صدقة_جارية #تذكير",
+   "tags": []
+  }
+ ]
 }
