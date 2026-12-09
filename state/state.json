@@ -53,7 +53,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 11
+   "i": 12
   },
   "pool:friday": {
    "i": 2
@@ -66,7 +66,7 @@
   "afternoon": "2026-12-09",
   "morning": "2026-12-09",
   "evening": "2026-12-08",
-  "discover": "2026-12-08",
+  "discover": "2026-12-09",
   "friday_asr": "2026-12-04"
  },
  "log": [
@@ -1282,6 +1282,24 @@
     "youtube": {
      "id": "bXwlvMyu7WI",
      "url": "https://youtube.com/shorts/bXwlvMyu7WI"
+    }
+   }
+  },
+  {
+   "t": "2026-12-09T18:02+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 12 qatami",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18038713697886898",
+     "url": "https://www.instagram.com/reel/Dgu2tj_OlEN/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "Adba6YnusAs",
+     "url": "https://youtube.com/shorts/Adba6YnusAs"
     }
    }
   }
