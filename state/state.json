@@ -58,7 +58,7 @@
    "i": 13
   },
   "pool:friday": {
-   "i": 2
+   "i": 3
   },
   "pool:friday_hour": {
    "i": 2
@@ -69,7 +69,7 @@
  },
  "slots": {
   "afternoon": "2026-12-10",
-  "morning": "2026-12-10",
+  "morning": "2026-12-11",
   "evening": "2026-12-10",
   "discover": "2026-12-10",
   "friday_asr": "2026-12-04"
@@ -1391,6 +1391,23 @@
     "youtube": {
      "id": "CeombrQNOHU",
      "url": "https://youtube.com/shorts/CeombrQNOHU"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T12:02+03:00",
+   "slot": "morning",
+   "stream": "pool:friday",
+   "item": "occasion:friday fr3 luhaidan",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18094286474713538",
+     "url": "https://www.instagram.com/reel/DgzXFNazeBA/"
+    },
+    "youtube": {
+     "id": "heDpuhKUCfw",
+     "url": "https://youtube.com/shorts/heDpuhKUCfw"
     }
    }
   }
