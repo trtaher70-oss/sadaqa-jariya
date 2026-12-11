@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 46,
-   "rot": 23,
+   "n": 48,
+   "rot": 24,
    "khatma": 1
   },
   "podcast": {
@@ -68,7 +68,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-10",
+  "afternoon": "2026-12-11",
   "morning": "2026-12-11",
   "evening": "2026-12-10",
   "discover": "2026-12-10",
@@ -1408,6 +1408,23 @@
     "youtube": {
      "id": "heDpuhKUCfw",
      "url": "https://youtube.com/shorts/heDpuhKUCfw"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:46-47 mansour",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18086253173370409",
+     "url": "https://www.instagram.com/reel/DgzroXbsjTg/"
+    },
+    "youtube": {
+     "id": "A_V5hUxzKek",
+     "url": "https://youtube.com/shorts/A_V5hUxzKek"
     }
    }
   }
