@@ -55,7 +55,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 13
+   "i": 14
   },
   "pool:friday": {
    "i": 3
@@ -71,7 +71,7 @@
   "afternoon": "2026-12-11",
   "morning": "2026-12-11",
   "evening": "2026-12-10",
-  "discover": "2026-12-10",
+  "discover": "2026-12-11",
   "friday_asr": "2026-12-11"
  },
  "log": [
@@ -1438,6 +1438,24 @@
     "instagram": {
      "id": "18119211641164019",
      "url": "https://www.instagram.com/reel/Dgz17T3gIbh/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 14 nufais",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18121601045000847",
+     "url": "https://www.instagram.com/reel/Dg0ANHaBZFi/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "rSuck-1IRV4",
+     "url": "https://youtube.com/shorts/rSuck-1IRV4"
     }
    }
   }
