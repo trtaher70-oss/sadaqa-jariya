@@ -57,7 +57,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 14
+   "i": 15
   },
   "pool:friday": {
    "i": 3
@@ -73,7 +73,7 @@
   "afternoon": "2026-12-12",
   "morning": "2026-12-12",
   "evening": "2026-12-11",
-  "discover": "2026-12-11",
+  "discover": "2026-12-12",
   "friday_asr": "2026-12-11"
  },
  "log": [
@@ -1509,6 +1509,24 @@
     "youtube": {
      "id": "YvmWKVTaUfk",
      "url": "https://youtube.com/shorts/YvmWKVTaUfk"
+    }
+   }
+  },
+  {
+   "t": "2026-12-12T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 15 peshawa",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18163291840464477",
+     "url": "https://www.instagram.com/reel/Dg2lD2AuDe6/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "15HK1praRGk",
+     "url": "https://youtube.com/shorts/15HK1praRGk"
     }
    }
   }
