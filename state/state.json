@@ -59,7 +59,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 15
+   "i": 16
   },
   "pool:friday": {
    "i": 3
@@ -75,7 +75,7 @@
   "afternoon": "2026-12-13",
   "morning": "2026-12-13",
   "evening": "2026-12-12",
-  "discover": "2026-12-12",
+  "discover": "2026-12-13",
   "friday_asr": "2026-12-11"
  },
  "log": [
@@ -1580,6 +1580,24 @@
     "youtube": {
      "id": "-M4vJLYFIfY",
      "url": "https://youtube.com/shorts/-M4vJLYFIfY"
+    }
+   }
+  },
+  {
+   "t": "2026-12-13T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 16 mansour",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18097843568674514",
+     "url": "https://www.instagram.com/reel/Dg5JyI8tK0n/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "Gv-qKdgIBuQ",
+     "url": "https://youtube.com/shorts/Gv-qKdgIBuQ"
     }
    }
   }
