@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 49,
-   "rot": 25,
+   "n": 51,
+   "rot": 26,
    "khatma": 1
   },
   "podcast": {
@@ -72,7 +72,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-12",
+  "afternoon": "2026-12-13",
   "morning": "2026-12-13",
   "evening": "2026-12-12",
   "discover": "2026-12-12",
@@ -1563,6 +1563,23 @@
     "youtube": {
      "id": "fbwSyu2x9c8",
      "url": "https://youtube.com/shorts/fbwSyu2x9c8"
+    }
+   }
+  },
+  {
+   "t": "2026-12-13T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:49-50 nufais",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17966858391208405",
+     "url": "https://www.instagram.com/reel/Dg41Wiix-P6/"
+    },
+    "youtube": {
+     "id": "-M4vJLYFIfY",
+     "url": "https://youtube.com/shorts/-M4vJLYFIfY"
     }
    }
   }
