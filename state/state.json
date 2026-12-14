@@ -61,7 +61,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 16
+   "i": 17
   },
   "pool:friday": {
    "i": 3
@@ -77,7 +77,7 @@
   "afternoon": "2026-12-14",
   "morning": "2026-12-14",
   "evening": "2026-12-13",
-  "discover": "2026-12-13",
+  "discover": "2026-12-14",
   "friday_asr": "2026-12-11"
  },
  "log": [
@@ -1651,6 +1651,24 @@
     "youtube": {
      "id": "q5CaZ4TZddM",
      "url": "https://youtube.com/shorts/q5CaZ4TZddM"
+    }
+   }
+  },
+  {
+   "t": "2026-12-14T18:02+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 17 islam",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17930322519202912",
+     "url": "https://www.instagram.com/reel/Dg7uqxuu_gY/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "hxAjEF-_m00",
+     "url": "https://youtube.com/shorts/hxAjEF-_m00"
     }
    }
   }
