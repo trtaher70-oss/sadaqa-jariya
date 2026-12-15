@@ -1,5 +1,5 @@
 {
- "today_hijri": "5 رجب 1448هـ",
+ "today_hijri": "6 رجب 1448هـ",
  "upcoming": [
   {
    "date": "2026-12-18",
@@ -364,6 +364,16 @@
    "pools": [
     "friday",
     "friday_hour"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "hijri": "20 رمضان 1448هـ",
+   "names": [
+    "رمضان"
+   ],
+   "pools": [
+    "ramadan"
    ]
   }
  ]
