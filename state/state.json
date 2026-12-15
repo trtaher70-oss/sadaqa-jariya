@@ -63,7 +63,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 17
+   "i": 18
   },
   "pool:friday": {
    "i": 3
@@ -79,7 +79,7 @@
   "afternoon": "2026-12-15",
   "morning": "2026-12-15",
   "evening": "2026-12-14",
-  "discover": "2026-12-14",
+  "discover": "2026-12-15",
   "friday_asr": "2026-12-11"
  },
  "log": [
@@ -1722,6 +1722,24 @@
     "youtube": {
      "id": "EpW1u3zje_o",
      "url": "https://youtube.com/shorts/EpW1u3zje_o"
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 18 wadee",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18118445039030615",
+     "url": "https://www.instagram.com/reel/Dg-Tf_gJK7F/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "GTEiF5wuB54",
+     "url": "https://youtube.com/shorts/GTEiF5wuB54"
     }
    }
   }
