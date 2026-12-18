@@ -74,7 +74,7 @@
    "i": 4
   },
   "pool:friday_hour": {
-   "i": 3
+   "i": 4
   },
   "pool:sacred": {
    "i": 1
@@ -85,7 +85,7 @@
   "morning": "2026-12-18",
   "evening": "2026-12-17",
   "discover": "2026-12-17",
-  "friday_asr": "2026-12-11"
+  "friday_asr": "2026-12-18"
  },
  "log": [
   {
@@ -1934,6 +1934,19 @@
     "youtube": {
      "id": "Yj89nrp_wPI",
      "url": "https://youtube.com/shorts/Yj89nrp_wPI"
+    }
+   }
+  },
+  {
+   "t": "2026-12-18T16:31+03:00",
+   "slot": "friday_asr",
+   "stream": "pool:friday_hour",
+   "item": "occasion:friday_hour fh4 peshawa",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "17999506293099889",
+     "url": "https://www.instagram.com/reel/DhF3dOwJ_Nj/"
     }
    }
   }
