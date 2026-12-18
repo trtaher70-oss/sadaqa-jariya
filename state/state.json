@@ -68,7 +68,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 20
+   "i": 21
   },
   "pool:friday": {
    "i": 4
@@ -84,7 +84,7 @@
   "afternoon": "2026-12-18",
   "morning": "2026-12-18",
   "evening": "2026-12-17",
-  "discover": "2026-12-17",
+  "discover": "2026-12-18",
   "friday_asr": "2026-12-18"
  },
  "log": [
@@ -1947,6 +1947,24 @@
     "instagram": {
      "id": "17999506293099889",
      "url": "https://www.instagram.com/reel/DhF3dOwJ_Nj/"
+    }
+   }
+  },
+  {
+   "t": "2026-12-18T18:02+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 21 raad",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18123989731956088",
+     "url": "https://www.instagram.com/reel/DhGB1A_lrHU/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "9pRB5Aj1VmE",
+     "url": "https://youtube.com/shorts/9pRB5Aj1VmE"
     }
    }
   }
