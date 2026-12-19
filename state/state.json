@@ -70,7 +70,7 @@
    "i": 1
   },
   "curated_trial": {
-   "i": 21
+   "i": 22
   },
   "pool:friday": {
    "i": 4
@@ -86,7 +86,7 @@
   "afternoon": "2026-12-19",
   "morning": "2026-12-19",
   "evening": "2026-12-18",
-  "discover": "2026-12-18",
+  "discover": "2026-12-19",
   "friday_asr": "2026-12-18"
  },
  "log": [
@@ -2018,6 +2018,24 @@
     "youtube": {
      "id": "lCca8di2SBA",
      "url": "https://youtube.com/shorts/lCca8di2SBA"
+    }
+   }
+  },
+  {
+   "t": "2026-12-19T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 22 luhaidan",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18016619528993723",
+     "url": "https://www.instagram.com/reel/DhImm9_hYiU/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "9nCZsdYaT4E",
+     "url": "https://youtube.com/shorts/9nCZsdYaT4E"
     }
    }
   }
