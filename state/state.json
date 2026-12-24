@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 70,
-   "rot": 37,
+   "n": 72,
+   "rot": 38,
    "khatma": 1
   },
   "podcast": {
@@ -92,7 +92,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-23",
+  "afternoon": "2026-12-24",
   "morning": "2026-12-24",
   "evening": "2026-12-23",
   "discover": "2026-12-23",
@@ -2355,6 +2355,23 @@
     "youtube": {
      "id": "ZO4gQN57Jvo",
      "url": "https://youtube.com/shorts/ZO4gQN57Jvo"
+    }
+   }
+  },
+  {
+   "t": "2026-12-24T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:70-71 luhaidan",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18104958077441335",
+     "url": "https://www.instagram.com/reel/DhVJ_TaiP1o/"
+    },
+    "youtube": {
+     "id": "cQUe0O3ufDU",
+     "url": "https://youtube.com/shorts/cQUe0O3ufDU"
     }
    }
   }
