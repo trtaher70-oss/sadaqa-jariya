@@ -86,7 +86,7 @@
    "i": 5
   },
   "pool:friday_hour": {
-   "i": 4
+   "i": 5
   },
   "pool:sacred": {
    "i": 1
@@ -97,7 +97,7 @@
   "morning": "2026-12-25",
   "evening": "2026-12-24",
   "discover": "2026-12-24",
-  "friday_asr": "2026-12-18"
+  "friday_asr": "2026-12-25"
  },
  "log": [
   {
@@ -2442,6 +2442,19 @@
     "youtube": {
      "id": "FtS4HFoXT0A",
      "url": "https://youtube.com/shorts/FtS4HFoXT0A"
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:31+03:00",
+   "slot": "friday_asr",
+   "stream": "pool:friday_hour",
+   "item": "occasion:friday_hour fh1 idrees",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18135961312849493",
+     "url": "https://www.instagram.com/reel/DhX5CgbugaD/"
     }
    }
   }
