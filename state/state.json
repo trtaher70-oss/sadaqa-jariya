@@ -83,7 +83,7 @@
    "i": 27
   },
   "pool:friday": {
-   "i": 4
+   "i": 5
   },
   "pool:friday_hour": {
    "i": 4
@@ -94,7 +94,7 @@
  },
  "slots": {
   "afternoon": "2026-12-24",
-  "morning": "2026-12-24",
+  "morning": "2026-12-25",
   "evening": "2026-12-24",
   "discover": "2026-12-24",
   "friday_asr": "2026-12-18"
@@ -2408,6 +2408,23 @@
     "youtube": {
      "id": "ETnMpSEtJWs",
      "url": "https://youtube.com/shorts/ETnMpSEtJWs"
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T12:01+03:00",
+   "slot": "morning",
+   "stream": "pool:friday",
+   "item": "occasion:friday fr5 qatami",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "17963860920339119",
+     "url": "https://www.instagram.com/reel/DhXaQYPP3_r/"
+    },
+    "youtube": {
+     "id": "bLwobRpnsaQ",
+     "url": "https://youtube.com/shorts/bLwobRpnsaQ"
     }
    }
   }
