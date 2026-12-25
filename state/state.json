@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 72,
-   "rot": 38,
+   "n": 74,
+   "rot": 39,
    "khatma": 1
   },
   "podcast": {
@@ -93,7 +93,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-24",
+  "afternoon": "2026-12-25",
   "morning": "2026-12-25",
   "evening": "2026-12-24",
   "discover": "2026-12-24",
@@ -2425,6 +2425,23 @@
     "youtube": {
      "id": "bLwobRpnsaQ",
      "url": "https://youtube.com/shorts/bLwobRpnsaQ"
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:72-73 peshawa",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17998058319081313",
+     "url": "https://www.instagram.com/reel/DhXuwKathC8/"
+    },
+    "youtube": {
+     "id": "FtS4HFoXT0A",
+     "url": "https://youtube.com/shorts/FtS4HFoXT0A"
     }
    }
   }
