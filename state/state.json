@@ -42,7 +42,8 @@
     "41",
     "29",
     "42",
-    "44"
+    "44",
+    "17"
    ]
   },
   "morning_queue": {
@@ -97,7 +98,7 @@
  "slots": {
   "afternoon": "2026-12-26",
   "morning": "2026-12-26",
-  "evening": "2026-12-25",
+  "evening": "2026-12-26",
   "discover": "2026-12-26",
   "friday_asr": "2026-12-25"
  },
@@ -2540,6 +2541,23 @@
      "id": "already",
      "url": "https://www.instagram.com/reel/DhZ_CBqhCW7/",
      "note": "منشور مسبقاً — لم يُكرَّر"
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:01+03:00",
+   "slot": "evening",
+   "stream": "podcast",
+   "item": "podcast 17",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18481749814142500",
+     "url": "https://www.instagram.com/reel/Dha8u_VOcwL/"
+    },
+    "youtube": {
+     "id": "frCfLFy-4Fc",
+     "url": "https://youtube.com/shorts/frCfLFy-4Fc"
     }
    }
   }
