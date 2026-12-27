@@ -84,7 +84,7 @@
    "i": 2
   },
   "curated_trial": {
-   "i": 29
+   "i": 30
   },
   "pool:friday": {
    "i": 5
@@ -100,7 +100,7 @@
   "afternoon": "2026-12-27",
   "morning": "2026-12-27",
   "evening": "2026-12-26",
-  "discover": "2026-12-26",
+  "discover": "2026-12-27",
   "friday_asr": "2026-12-25"
  },
  "log": [
@@ -2593,6 +2593,20 @@
     "youtube": {
      "id": "lZAB4hcw83M",
      "url": "https://youtube.com/shorts/lZAB4hcw83M"
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 30 raad",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "already",
+     "url": "https://www.instagram.com/reel/DhcjyYzhfIu/",
+     "note": "منشور مسبقاً — لم يُكرَّر"
     }
    }
   }
