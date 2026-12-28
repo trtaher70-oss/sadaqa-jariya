@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 76,
-   "rot": 42,
+   "n": 78,
+   "rot": 43,
    "khatma": 1
   },
   "podcast": {
@@ -99,7 +99,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-27",
+  "afternoon": "2026-12-28",
   "morning": "2026-12-28",
   "evening": "2026-12-27",
   "discover": "2026-12-27",
@@ -2643,6 +2643,23 @@
     "youtube": {
      "id": "k28ehuSCO2E",
      "url": "https://youtube.com/shorts/k28ehuSCO2E"
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:76-77 islam",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18132460579923949",
+     "url": "https://www.instagram.com/reel/DhfdI7vgVq8/"
+    },
+    "youtube": {
+     "id": "xVnFEDEkLJc",
+     "url": "https://youtube.com/shorts/xVnFEDEkLJc"
     }
    }
   }
