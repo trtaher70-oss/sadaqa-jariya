@@ -1,5 +1,5 @@
 {
- "today_hijri": "18 رجب 1448هـ",
+ "today_hijri": "19 رجب 1448هـ",
  "upcoming": [
   {
    "date": "2027-01-01",
@@ -454,6 +454,17 @@
    ],
    "pools": [
     "shawwal"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "hijri": "4 شوال 1448هـ",
+   "names": [
+    "يوم الجمعة"
+   ],
+   "pools": [
+    "friday",
+    "friday_hour"
    ]
   }
  ]
