@@ -5,8 +5,8 @@
   },
   "khatma": {
    "su": 2,
-   "n": 80,
-   "rot": 44,
+   "n": 82,
+   "rot": 45,
    "khatma": 1
   },
   "podcast": {
@@ -102,7 +102,7 @@
   }
  },
  "slots": {
-  "afternoon": "2026-12-29",
+  "afternoon": "2026-12-30",
   "morning": "2026-12-30",
   "evening": "2026-12-29",
   "discover": "2026-12-29",
@@ -2780,6 +2780,23 @@
     "youtube": {
      "id": "txj1jJjopiw",
      "url": "https://youtube.com/shorts/txj1jJjopiw"
+    }
+   }
+  },
+  {
+   "t": "2026-12-30T15:01+03:00",
+   "slot": "afternoon",
+   "stream": "khatma",
+   "item": "khatma 2:80-81 raad",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17962648125342348",
+     "url": "https://www.instagram.com/reel/Dhkm1nzTO69/"
+    },
+    "youtube": {
+     "id": "-YQIwoQzHmE",
+     "url": "https://youtube.com/shorts/-YQIwoQzHmE"
     }
    }
   }
