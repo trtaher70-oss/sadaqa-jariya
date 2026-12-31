@@ -1,7 +1,7 @@
 {
  "streams": {
   "curated": {
-   "i": 33
+   "i": 34
   },
   "khatma": {
    "su": 2,
@@ -104,7 +104,7 @@
  },
  "slots": {
   "afternoon": "2026-12-30",
-  "morning": "2026-12-30",
+  "morning": "2026-12-31",
   "evening": "2026-12-30",
   "discover": "2026-12-30",
   "friday_asr": "2026-12-25"
@@ -2829,6 +2829,23 @@
     "youtube": {
      "id": "i3W3Hy24RJo",
      "url": "https://youtube.com/shorts/i3W3Hy24RJo"
+    }
+   }
+  },
+  {
+   "t": "2026-12-31T12:01+03:00",
+   "slot": "morning",
+   "stream": "curated",
+   "item": "curated 02 mansour",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "18135062534481794",
+     "url": "https://www.instagram.com/reel/Dhm280DSX5G/"
+    },
+    "youtube": {
+     "id": "YkK4bP-URvA",
+     "url": "https://youtube.com/shorts/YkK4bP-URvA"
     }
    }
   }
