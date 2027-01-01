@@ -94,7 +94,7 @@
    "i": 34
   },
   "pool:friday": {
-   "i": 5
+   "i": 6
   },
   "pool:friday_hour": {
    "i": 5
@@ -105,7 +105,7 @@
  },
  "slots": {
   "afternoon": "2026-12-31",
-  "morning": "2026-12-31",
+  "morning": "2027-01-01",
   "evening": "2026-12-31",
   "discover": "2026-12-31",
   "friday_asr": "2026-12-25"
@@ -2899,6 +2899,23 @@
     "youtube": {
      "id": "Gp2TudtvHQg",
      "url": "https://youtube.com/shorts/Gp2TudtvHQg"
+    }
+   }
+  },
+  {
+   "t": "2027-01-01T12:01+03:00",
+   "slot": "morning",
+   "stream": "pool:friday",
+   "item": "occasion:friday fr6 hazza",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18112864213979216",
+     "url": "https://www.instagram.com/reel/Dhpb1MPOo40/"
+    },
+    "youtube": {
+     "id": "qyU4m-VIMY0",
+     "url": "https://youtube.com/shorts/qyU4m-VIMY0"
     }
    }
   }
