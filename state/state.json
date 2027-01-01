@@ -91,7 +91,7 @@
    "i": 2
   },
   "curated_trial": {
-   "i": 34
+   "i": 35
   },
   "pool:friday": {
    "i": 6
@@ -107,7 +107,7 @@
   "afternoon": "2027-01-01",
   "morning": "2027-01-01",
   "evening": "2026-12-31",
-  "discover": "2026-12-31",
+  "discover": "2027-01-01",
   "friday_asr": "2027-01-01"
  },
  "log": [
@@ -2946,6 +2946,24 @@
     "instagram": {
      "id": "18042396146662310",
      "url": "https://www.instagram.com/reel/Dhp6oSuhRMO/"
+    }
+   }
+  },
+  {
+   "t": "2027-01-01T18:01+03:00",
+   "slot": "discover",
+   "stream": "curated_trial",
+   "item": "discover 03 idrees",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "17924986332467497",
+     "url": "https://www.instagram.com/reel/DhqE9O3JlMX/",
+     "trial": "SS_PERFORMANCE"
+    },
+    "youtube": {
+     "id": "iA3klsBIMRI",
+     "url": "https://youtube.com/shorts/iA3klsBIMRI"
     }
    }
   }
