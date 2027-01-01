@@ -97,7 +97,7 @@
    "i": 6
   },
   "pool:friday_hour": {
-   "i": 5
+   "i": 6
   },
   "pool:sacred": {
    "i": 1
@@ -108,7 +108,7 @@
   "morning": "2027-01-01",
   "evening": "2026-12-31",
   "discover": "2026-12-31",
-  "friday_asr": "2026-12-25"
+  "friday_asr": "2027-01-01"
  },
  "log": [
   {
@@ -2933,6 +2933,19 @@
     "youtube": {
      "id": "MReSlefkTl0",
      "url": "https://youtube.com/shorts/MReSlefkTl0"
+    }
+   }
+  },
+  {
+   "t": "2027-01-01T16:31+03:00",
+   "slot": "friday_asr",
+   "stream": "pool:friday_hour",
+   "item": "occasion:friday_hour fh2 luhaidan",
+   "occasion": "يوم الجمعة",
+   "results": {
+    "instagram": {
+     "id": "18042396146662310",
+     "url": "https://www.instagram.com/reel/Dhp6oSuhRMO/"
     }
    }
   }
