@@ -1,7 +1,7 @@
 {
  "streams": {
   "curated": {
-   "i": 34
+   "i": 35
   },
   "khatma": {
    "su": 2,
@@ -106,7 +106,7 @@
  },
  "slots": {
   "afternoon": "2027-01-01",
-  "morning": "2027-01-01",
+  "morning": "2027-01-02",
   "evening": "2027-01-01",
   "discover": "2027-01-01",
   "friday_asr": "2027-01-01"
@@ -2982,6 +2982,20 @@
     "youtube": {
      "id": "1Yzi2kltUnI",
      "url": "https://youtube.com/shorts/1Yzi2kltUnI"
+    }
+   }
+  },
+  {
+   "t": "2027-01-02T12:01+03:00",
+   "slot": "morning",
+   "stream": "curated",
+   "item": "curated 03 wadee",
+   "occasion": null,
+   "results": {
+    "instagram": {
+     "id": "already",
+     "url": "https://www.instagram.com/reel/DhqE9O3JlMX/",
+     "note": "منشور مسبقاً — لم يُكرَّر"
     }
    }
   }
